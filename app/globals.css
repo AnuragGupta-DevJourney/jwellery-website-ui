@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+* {
+  /* border: 1px solid black; */
+}
+
+:root {
+  --primary: #18423d;
+  --secondary: #1a1a1a;
+  --light: #ffffff;
+  --muted: #f5f5f5;
+  --accent: #c49a6c;
+  --cta: #004d46;
+  --cta-hover: #003d39;
+}
+
+#nav-link {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+  color: black; /* Optional */
+}
+
+#nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background-color: #003d39;
+  transition: width 0.2s ease-in-out;
+}
+
+#nav-link:hover::after {
+  width: 100%;
+}
+
+
+
+/* direct targetting the footer all links directly except social media links */
+footer > div a {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+  color: black; /* Optional */
+}
+
+footer > div a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 1.5px;
+  width: 0;
+  background-color: #003d39;
+  transition: width 0.2s ease-in-out;
+}
+
+footer > div a:not(#social-media-links a):hover::after {
+  width: 100%;
+}
